@@ -1,0 +1,20 @@
+test_approved_plan_expands_real_browsers_and_screen_sizes (test_workflow.WorkflowTests.test_approved_plan_expands_real_browsers_and_screen_sizes) ... ok
+test_changed_requirement_or_script_requires_new_review (test_workflow.WorkflowTests.test_changed_requirement_or_script_requires_new_review) ... ok
+test_checkout_decision_table_covers_all_eight_conditions (test_workflow.WorkflowTests.test_checkout_decision_table_covers_all_eight_conditions) ... ok
+test_drafts_and_unreviewed_semantics_are_blocked (test_workflow.WorkflowTests.test_drafts_and_unreviewed_semantics_are_blocked) ... ok
+test_editing_case_removes_approval (test_workflow.WorkflowTests.test_editing_case_removes_approval) ... ok
+test_gemini_network_failure_does_not_create_reference_cases_as_generated (test_workflow.WorkflowTests.test_gemini_network_failure_does_not_create_reference_cases_as_generated) ... ok
+test_junit_preserves_failure_error_skip_and_missing_results (test_workflow.WorkflowTests.test_junit_preserves_failure_error_skip_and_missing_results) ... ok
+test_manual_case_cannot_be_executed_by_reusing_another_script (test_workflow.WorkflowTests.test_manual_case_cannot_be_executed_by_reusing_another_script) ... ok
+test_missing_junit_is_an_error_for_every_planned_execution (test_workflow.WorkflowTests.test_missing_junit_is_an_error_for_every_planned_execution) ... ok
+test_parser_handles_fences_but_refuses_truncation_duplicates_and_wrong_types (test_workflow.WorkflowTests.test_parser_handles_fences_but_refuses_truncation_duplicates_and_wrong_types) ... ok
+test_realistic_gemini_payload_is_saved_as_draft_with_provenance (test_workflow.WorkflowTests.test_realistic_gemini_payload_is_saved_as_draft_with_provenance) ... ok
+test_reference_catalog_meets_minimum_and_contains_no_fake_ai_origin (test_workflow.WorkflowTests.test_reference_catalog_meets_minimum_and_contains_no_fake_ai_origin) ... ok
+test_selected_draft_or_wrong_suite_is_not_silently_ignored (test_workflow.WorkflowTests.test_selected_draft_or_wrong_suite_is_not_silently_ignored) ... ok
+test_truncated_gemini_finish_reason_is_rejected_even_if_json_parses (test_workflow.WorkflowTests.test_truncated_gemini_finish_reason_is_rejected_even_if_json_parses) ... ok
+test_unknown_acceptance_criterion_and_wrong_script_data_are_rejected (test_workflow.WorkflowTests.test_unknown_acceptance_criterion_and_wrong_script_data_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.843s
+
+OK

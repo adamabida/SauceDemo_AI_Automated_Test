@@ -1,0 +1,4 @@
+# Interface, storage, and Gemini client: Python standard library.
+# Versions available in the local cache and used for verification.
+selenium==4.53.0
+pytest==9.2.0

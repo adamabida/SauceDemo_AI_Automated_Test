@@ -1,0 +1,35 @@
+E                                                                        [100%]
+==================================== ERRORS ====================================
+___________ ERROR at setup of test_functional[TC-LOGIN_VALID-chrome] ___________
+/home/adam/.cache/uv/archive-v0/vYX4PVXs9o0rEhq9/selenium/webdriver/common/utils.py:38: in free_port
+    free_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.12/socket.py:233: in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+E   PermissionError: [Errno 1] Operation not permitted
+
+During handling of the above exception, another exception occurred:
+/home/adam/.cache/uv/archive-v0/vYX4PVXs9o0rEhq9/selenium/webdriver/common/utils.py:45: in free_port
+    free_socket = socket.socket(socket.AF_INET6, socket.SOCK_STREAM)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.12/socket.py:233: in __init__
+    _socket.socket.__init__(self, family, type, proto, fileno)
+E   PermissionError: [Errno 1] Operation not permitted
+
+The above exception was the direct cause of the following exception:
+tests/conftest.py:54: in driver
+    service=ChromeService(executable_path=os.environ['CHROMEDRIVER']) if os.getenv('CHROMEDRIVER') else ChromeService()
+                                                                                                        ^^^^^^^^^^^^^^^
+/home/adam/.cache/uv/archive-v0/vYX4PVXs9o0rEhq9/selenium/webdriver/chrome/service.py:51: in __init__
+    super().__init__(
+/home/adam/.cache/uv/archive-v0/vYX4PVXs9o0rEhq9/selenium/webdriver/chromium/service.py:73: in __init__
+    super().__init__(
+/home/adam/.cache/uv/archive-v0/vYX4PVXs9o0rEhq9/selenium/webdriver/common/service.py:74: in __init__
+    self.port = port or utils.free_port()
+                        ^^^^^^^^^^^^^^^^^
+/home/adam/.cache/uv/archive-v0/vYX4PVXs9o0rEhq9/selenium/webdriver/common/utils.py:50: in free_port
+    raise RuntimeError("Can't find free port (Unable to bind to IPv4 or IPv6)") from err
+E   RuntimeError: Can't find free port (Unable to bind to IPv4 or IPv6)
+=========================== short test summary info ============================
+ERROR tests/functional/test_functional.py::test_functional[TC-LOGIN_VALID-chrome]
+1 error in 0.42s

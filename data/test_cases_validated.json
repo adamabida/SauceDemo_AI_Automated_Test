@@ -1,0 +1,1225 @@
+[
+  {
+    "id": "TC-CART_ADD_ONE",
+    "automation_id": "cart_add_one",
+    "user_story_id": "US-03",
+    "acceptance_criterion": "AC-03-1",
+    "objective": "Add one item.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Add Backpack.",
+      "Open the cart."
+    ],
+    "expected_result": "Backpack, USD 29.99, quantity 1, and badge 1.",
+    "test_type": "positive",
+    "technique": "boundary_value_analysis",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "da44fdfee0296aeac40834f18a77ccc459e3de34fab7b68b78ad44791a694ca2",
+    "contract_hash": "63a9055b134600c7c870c97bd3c67c09708ceb85e092bb2be7fcffa6873e2c7b"
+  },
+  {
+    "id": "TC-CART_ADD_TWO",
+    "automation_id": "cart_add_two",
+    "user_story_id": "US-03",
+    "acceptance_criterion": "AC-03-2",
+    "objective": "Add two items.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Add Backpack and Bike Light.",
+      "Open the cart."
+    ],
+    "expected_result": "Backpack and Bike Light; two rows and badge 2.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "da44fdfee0296aeac40834f18a77ccc459e3de34fab7b68b78ad44791a694ca2",
+    "contract_hash": "0a1b65749489b61fdae4de5270cfe8a212c914a836aa181ccfa797ddeb148d7c"
+  },
+  {
+    "id": "TC-CART_CONTINUE",
+    "automation_id": "cart_continue",
+    "user_story_id": "US-03",
+    "acceptance_criterion": "AC-03-5",
+    "objective": "Return to products.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Add Backpack.",
+      "Open the cart.",
+      "Click Continue Shopping."
+    ],
+    "expected_result": "The catalogue is visible and badge 1 is preserved.",
+    "test_type": "positive",
+    "technique": "state_transition",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "da44fdfee0296aeac40834f18a77ccc459e3de34fab7b68b78ad44791a694ca2",
+    "contract_hash": "b669e1a38ff22ef38483b798ef338e7cc0a568d9f3de8c429e60b222f64ed4a5"
+  },
+  {
+    "id": "TC-CART_EMPTY",
+    "automation_id": "cart_empty",
+    "user_story_id": "US-03",
+    "acceptance_criterion": "AC-03-6",
+    "objective": "View an initially empty cart.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": []
+    },
+    "steps": [
+      "Sign in.",
+      "Open the cart without adding products."
+    ],
+    "expected_result": "No rows and no badge.",
+    "test_type": "positive",
+    "technique": "boundary_value_analysis",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "da44fdfee0296aeac40834f18a77ccc459e3de34fab7b68b78ad44791a694ca2",
+    "contract_hash": "d9f758537e1ebaea10dae53c374d2d238011fce09145dca5f076a25bb7ac5c78"
+  },
+  {
+    "id": "TC-CART_PERSIST_REFRESH",
+    "automation_id": "cart_persist_refresh",
+    "user_story_id": "US-03",
+    "acceptance_criterion": "AC-03-4",
+    "objective": "Preserve the cart after refreshing.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Add Backpack.",
+      "Open the cart.",
+      "Refresh the page."
+    ],
+    "expected_result": "Backpack and badge 1 remain visible.",
+    "test_type": "positive",
+    "technique": "state_transition",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "da44fdfee0296aeac40834f18a77ccc459e3de34fab7b68b78ad44791a694ca2",
+    "contract_hash": "c1b08890be5284571e7db0e0d6324e22d27489934a58535948c912f9034f7334"
+  },
+  {
+    "id": "TC-CART_REMOVE_LAST",
+    "automation_id": "cart_remove_last",
+    "user_story_id": "US-03",
+    "acceptance_criterion": "AC-03-3",
+    "objective": "Remove the last item.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Add Backpack.",
+      "Open the cart.",
+      "Remove Backpack."
+    ],
+    "expected_result": "No rows and no badge.",
+    "test_type": "positive",
+    "technique": "boundary_value_analysis",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "da44fdfee0296aeac40834f18a77ccc459e3de34fab7b68b78ad44791a694ca2",
+    "contract_hash": "4e68a0bba1ba80a90a3552729f891b69db13abaa0b256f905bc41d871b2d97c9"
+  },
+  {
+    "id": "TC-CHECKOUT_000",
+    "automation_id": "checkout_000",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-1",
+    "objective": "First name/last name/postal code combination: 000",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "",
+      "last_name": "",
+      "postal_code": "",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Enter the three specified values.",
+      "Click Continue."
+    ],
+    "expected_result": "Error: First Name is required",
+    "test_type": "negative",
+    "technique": "decision_table",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "2c6c1cc912d1151bc7be5a324f3e9409bb2faeca2120bc14f50dba49c168b44d"
+  },
+  {
+    "id": "TC-CHECKOUT_001",
+    "automation_id": "checkout_001",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-1",
+    "objective": "First name/last name/postal code combination: 001",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "",
+      "last_name": "",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Enter the three specified values.",
+      "Click Continue."
+    ],
+    "expected_result": "Error: First Name is required",
+    "test_type": "negative",
+    "technique": "decision_table",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "21bf60e731eec9754b94bad4d4bb0ca7b6081b4fe2efeb8bb02a3c8fcac3a8ad"
+  },
+  {
+    "id": "TC-CHECKOUT_010",
+    "automation_id": "checkout_010",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-1",
+    "objective": "First name/last name/postal code combination: 010",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "",
+      "last_name": "Student",
+      "postal_code": "",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Enter the three specified values.",
+      "Click Continue."
+    ],
+    "expected_result": "Error: First Name is required",
+    "test_type": "negative",
+    "technique": "decision_table",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "499e76b4c3c62296e5450b2749339f2abca1829ab9c9037a0093000cb0a72fc9"
+  },
+  {
+    "id": "TC-CHECKOUT_011",
+    "automation_id": "checkout_011",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-1",
+    "objective": "First name/last name/postal code combination: 011",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Enter the three specified values.",
+      "Click Continue."
+    ],
+    "expected_result": "Error: First Name is required",
+    "test_type": "negative",
+    "technique": "decision_table",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "65b467adc28e32b15f9923913b896080e11eda0d04f9e64a09546256527c2537"
+  },
+  {
+    "id": "TC-CHECKOUT_100",
+    "automation_id": "checkout_100",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-1",
+    "objective": "First name/last name/postal code combination: 100",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "",
+      "postal_code": "",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Enter the three specified values.",
+      "Click Continue."
+    ],
+    "expected_result": "Error: Last Name is required",
+    "test_type": "negative",
+    "technique": "decision_table",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "52ef4b65fcb673d603702c44366d103df0a273167e2a0e3faad2160a7165793a"
+  },
+  {
+    "id": "TC-CHECKOUT_101",
+    "automation_id": "checkout_101",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-1",
+    "objective": "First name/last name/postal code combination: 101",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Enter the three specified values.",
+      "Click Continue."
+    ],
+    "expected_result": "Error: Last Name is required",
+    "test_type": "negative",
+    "technique": "decision_table",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "5214202e970349b353122ec2e4e36246d11c9ba6634ed640fcc8de6b1fb2b20f"
+  },
+  {
+    "id": "TC-CHECKOUT_110",
+    "automation_id": "checkout_110",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-1",
+    "objective": "First name/last name/postal code combination: 110",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Enter the three specified values.",
+      "Click Continue."
+    ],
+    "expected_result": "Error: Postal Code is required",
+    "test_type": "negative",
+    "technique": "decision_table",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "91f5225291aea348af851c52cc96585e7cf6640fbfd5466c599c39294fa121ae"
+  },
+  {
+    "id": "TC-CHECKOUT_111",
+    "automation_id": "checkout_111",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-2",
+    "objective": "First name/last name/postal code combination: 111",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Enter the three specified values.",
+      "Click Continue."
+    ],
+    "expected_result": "Checkout: Overview is visible.",
+    "test_type": "positive",
+    "technique": "decision_table",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "4dfe348914ec027cc4ce32d0e001b2f456327aeaabe834c41d35cda5110902b9"
+  },
+  {
+    "id": "TC-CHECKOUT_CANCEL_INFO",
+    "automation_id": "checkout_cancel_info",
+    "user_story_id": "US-04",
+    "acceptance_criterion": "AC-04-3",
+    "objective": "Cancel customer information.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in and add Backpack.",
+      "Open Checkout.",
+      "Click Cancel."
+    ],
+    "expected_result": "Your Cart remains visible with Backpack.",
+    "test_type": "positive",
+    "technique": "state_transition",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "f8ac19748a48a876cc79ef3ea752772358a4805e17a9d9f68b8fd351eeba1570",
+    "contract_hash": "9fc12b31694fafd17064ce710e6b3ad24c08444b62d6bd6c7ad6a9a6cadbe62c"
+  },
+  {
+    "id": "TC-CHECKOUT_CANCEL_OVERVIEW",
+    "automation_id": "checkout_cancel_overview",
+    "user_story_id": "US-05",
+    "acceptance_criterion": "AC-05-2",
+    "objective": "Cancel the order overview.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Reach the order overview with Backpack.",
+      "Click Cancel."
+    ],
+    "expected_result": "The catalogue is visible and the cart retains Backpack.",
+    "test_type": "positive",
+    "technique": "state_transition",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "be229221745d1c7b97116c1e7c94c69c3e2950f9c82a38a414b54c72173ff3a3",
+    "contract_hash": "55bf8124e33169e0ac0ac7bce1a455f5ee3a3fcc0a22bc0605c87e5ef066953b"
+  },
+  {
+    "id": "TC-CHECKOUT_FINISH",
+    "automation_id": "checkout_finish",
+    "user_story_id": "US-05",
+    "acceptance_criterion": "AC-05-3",
+    "objective": "Complete an order.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Reach the order overview with Backpack.",
+      "Click Finish.",
+      "Click Back Home."
+    ],
+    "expected_result": "Thank you for your order!; no badge; returning to products is possible.",
+    "test_type": "positive",
+    "technique": "state_transition",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "be229221745d1c7b97116c1e7c94c69c3e2950f9c82a38a414b54c72173ff3a3",
+    "contract_hash": "60d138dbf75eefc5124e4c5301b2bd2c76ee6b329dac953980ce2d29c5eff6a5"
+  },
+  {
+    "id": "TC-CHECKOUT_TOTALS",
+    "automation_id": "checkout_totals",
+    "user_story_id": "US-05",
+    "acceptance_criterion": "AC-05-1",
+    "objective": "Check the amounts for two items.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Add Backpack and Bike Light.",
+      "Enter customer information.",
+      "Compare amounts with an independent calculation."
+    ],
+    "expected_result": "Subtotal USD 39.98; tax USD 3.20; total USD 43.18.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "be229221745d1c7b97116c1e7c94c69c3e2950f9c82a38a414b54c72173ff3a3",
+    "contract_hash": "d956ff26a7d113ca0e091a629434bf2cad14d0f17d11cb71bef9ce23857e2eeb"
+  },
+  {
+    "id": "TC-CROSS_CART",
+    "automation_id": "cross_cart",
+    "user_story_id": "US-06",
+    "acceptance_criterion": "AC-06-1",
+    "objective": "Cross-browser cart",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack",
+        "Sauce Labs Bike Light"
+      ]
+    },
+    "steps": [
+      "Create separate Chrome and Firefox sessions.",
+      "Execute the specified journey."
+    ],
+    "expected_result": "The journey succeeds on Chrome and Firefox.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "cross_browser",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "50f834f1ff750a1db490939d2b92d681a360a869ebd1cf51dbcfca79ca8c1fcb",
+    "contract_hash": "c6a39aeb68447f01c26ec3a781e682905790e4fc22a88eb9d40f4a009e2a9575"
+  },
+  {
+    "id": "TC-CROSS_CHECKOUT",
+    "automation_id": "cross_checkout",
+    "user_story_id": "US-06",
+    "acceptance_criterion": "AC-06-1",
+    "objective": "Cross-browser checkout",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Create separate Chrome and Firefox sessions.",
+      "Execute the specified journey."
+    ],
+    "expected_result": "The journey succeeds on Chrome and Firefox.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "cross_browser",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "50f834f1ff750a1db490939d2b92d681a360a869ebd1cf51dbcfca79ca8c1fcb",
+    "contract_hash": "15c0cf179b9eabb1c86c4926f368aa42ecac83772ec423c508fd915a6678f767"
+  },
+  {
+    "id": "TC-CROSS_LOGIN",
+    "automation_id": "cross_login",
+    "user_story_id": "US-06",
+    "acceptance_criterion": "AC-06-1",
+    "objective": "Cross-browser login",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "steps": [
+      "Create separate Chrome and Firefox sessions.",
+      "Execute the specified journey."
+    ],
+    "expected_result": "The journey succeeds on Chrome and Firefox.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "cross_browser",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "50f834f1ff750a1db490939d2b92d681a360a869ebd1cf51dbcfca79ca8c1fcb",
+    "contract_hash": "91a06a6e54c510664250cb73aff62f7278e584421257e7d7fe00d7fef9c2cfdc"
+  },
+  {
+    "id": "TC-EMPTY_BOTH",
+    "automation_id": "empty_both",
+    "user_story_id": "US-01",
+    "acceptance_criterion": "AC-01-4",
+    "objective": "Verify scenario empty_both",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "",
+      "password": ""
+    },
+    "steps": [
+      "Open the login page.",
+      "Enter the specified data.",
+      "Click Login and check the result."
+    ],
+    "expected_result": "Username is required",
+    "test_type": "negative",
+    "technique": "boundary_value_analysis",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "6756373d6a1a87d14a20ad9eb0adf236bc8f8daf92da00bc499fa3cfe83a8902",
+    "contract_hash": "b736b120ce39ed4359ccbf0705f6ce3afa6441e49a93fddcba8b8941c8e3cd90"
+  },
+  {
+    "id": "TC-EMPTY_PASSWORD",
+    "automation_id": "empty_password",
+    "user_story_id": "US-01",
+    "acceptance_criterion": "AC-01-4",
+    "objective": "Verify scenario empty_password",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": ""
+    },
+    "steps": [
+      "Open the login page.",
+      "Enter the specified data.",
+      "Click Login and check the result."
+    ],
+    "expected_result": "Password is required",
+    "test_type": "negative",
+    "technique": "boundary_value_analysis",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "6756373d6a1a87d14a20ad9eb0adf236bc8f8daf92da00bc499fa3cfe83a8902",
+    "contract_hash": "794d33f5f30d58e46f4bc7d487fd00526e89c9f785f739e251385ebe56e45938"
+  },
+  {
+    "id": "TC-EMPTY_USERNAME",
+    "automation_id": "empty_username",
+    "user_story_id": "US-01",
+    "acceptance_criterion": "AC-01-4",
+    "objective": "Verify scenario empty_username",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "",
+      "password": "secret_sauce"
+    },
+    "steps": [
+      "Open the login page.",
+      "Enter the specified data.",
+      "Click Login and check the result."
+    ],
+    "expected_result": "Username is required",
+    "test_type": "negative",
+    "technique": "boundary_value_analysis",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "6756373d6a1a87d14a20ad9eb0adf236bc8f8daf92da00bc499fa3cfe83a8902",
+    "contract_hash": "d99a7760acc8b9c88b1234075cf77806c4280a1f9776fda287d604977c6571ff"
+  },
+  {
+    "id": "TC-INVENTORY_LOADED",
+    "automation_id": "inventory_loaded",
+    "user_story_id": "US-02",
+    "acceptance_criterion": "AC-02-1",
+    "objective": "Check the standard catalogue.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "steps": [
+      "Sign in.",
+      "Inspect the six product cards."
+    ],
+    "expected_result": "Six products have names, positive prices, and cart buttons.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "1f49c8edeb6267de782f0fa1dc5ccdb28b26ec5b5806094e2e8a8711764f5306",
+    "contract_hash": "fc6433f68d56fc30191a0488a6a2b925de1cdd464084b35b416a3c0d6bbb7c34"
+  },
+  {
+    "id": "TC-LOCKED_USER",
+    "automation_id": "locked_user",
+    "user_story_id": "US-01",
+    "acceptance_criterion": "AC-01-3",
+    "objective": "Verify scenario locked_user",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "locked_out_user",
+      "password": "secret_sauce"
+    },
+    "steps": [
+      "Open the login page.",
+      "Enter the specified data.",
+      "Click Login and check the result."
+    ],
+    "expected_result": "Sorry, this user has been locked out.",
+    "test_type": "negative",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "6756373d6a1a87d14a20ad9eb0adf236bc8f8daf92da00bc499fa3cfe83a8902",
+    "contract_hash": "ab1c4727ca48b0d7628b16a6a4137913c46df08121c812e3c91ab1e5dce3bf0d"
+  },
+  {
+    "id": "TC-LOGIN_VALID",
+    "automation_id": "login_valid",
+    "user_story_id": "US-01",
+    "acceptance_criterion": "AC-01-1",
+    "objective": "Verify scenario login_valid",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "steps": [
+      "Open the login page.",
+      "Enter the specified data.",
+      "Click Login and check the result."
+    ],
+    "expected_result": "The catalogue is visible.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "6756373d6a1a87d14a20ad9eb0adf236bc8f8daf92da00bc499fa3cfe83a8902",
+    "contract_hash": "74c7331175cd015a19d68cd2cac34cbf1489d5bada5d7486ce402f1e39462187"
+  },
+  {
+    "id": "TC-LOGOUT",
+    "automation_id": "logout",
+    "user_story_id": "US-01",
+    "acceptance_criterion": "AC-01-5",
+    "objective": "Sign out.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "steps": [
+      "Sign in.",
+      "Open the menu.",
+      "Click Logout."
+    ],
+    "expected_result": "The login form is visible.",
+    "test_type": "positive",
+    "technique": "state_transition",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "6756373d6a1a87d14a20ad9eb0adf236bc8f8daf92da00bc499fa3cfe83a8902",
+    "contract_hash": "88407c28f1e9dc1bcbb1aa13f3b70f510f8af12388915935d89c0b64f123cb90"
+  },
+  {
+    "id": "TC-PERFORMANCE_CHECKOUT",
+    "automation_id": "performance_checkout",
+    "user_story_id": "US-06",
+    "acceptance_criterion": "AC-06-3",
+    "objective": "Measure the full journey.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Execute and check the described journey."
+    ],
+    "expected_result": "Duration within CHECKOUT_BUDGET_SECONDS (default 30 s).",
+    "test_type": "positive",
+    "technique": "use_case",
+    "suite": "performance",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "50f834f1ff750a1db490939d2b92d681a360a869ebd1cf51dbcfca79ca8c1fcb",
+    "contract_hash": "d1f42706959777b59b4468b475598d0ba6044ea992fa60bcf55f431e12a18aaf"
+  },
+  {
+    "id": "TC-PERFORMANCE_LOGIN",
+    "automation_id": "performance_login",
+    "user_story_id": "US-06",
+    "acceptance_criterion": "AC-06-3",
+    "objective": "Measure login time.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "steps": [
+      "Sign in.",
+      "Execute and check the described journey."
+    ],
+    "expected_result": "Duration within LOGIN_BUDGET_SECONDS (default 15 s).",
+    "test_type": "positive",
+    "technique": "use_case",
+    "suite": "performance",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "50f834f1ff750a1db490939d2b92d681a360a869ebd1cf51dbcfca79ca8c1fcb",
+    "contract_hash": "84242e8ca9b8a14958044a42af405d55d8631a0181bb99b1ee281e72dd1e7717"
+  },
+  {
+    "id": "TC-PRODUCT_DETAILS",
+    "automation_id": "product_details",
+    "user_story_id": "US-02",
+    "acceptance_criterion": "AC-02-3",
+    "objective": "View product details.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Open the Backpack.",
+      "Check the name and price.",
+      "Click Back to products."
+    ],
+    "expected_result": "Backpack: Sauce Labs Backpack, USD 29.99; return to the catalogue.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "1f49c8edeb6267de782f0fa1dc5ccdb28b26ec5b5806094e2e8a8711764f5306",
+    "contract_hash": "afac6e0f0b616efc41288350aace900c13673e1e599a044914c4162d22a01505"
+  },
+  {
+    "id": "TC-RESPONSIVE_JOURNEY",
+    "automation_id": "responsive_journey",
+    "user_story_id": "US-06",
+    "acceptance_criterion": "AC-06-2",
+    "objective": "Journey across three screen sizes.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "first_name": "Test",
+      "last_name": "Student",
+      "postal_code": "3000",
+      "products": [
+        "Sauce Labs Backpack"
+      ],
+      "viewports": [
+        [
+          375,
+          812
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          1440,
+          900
+        ]
+      ]
+    },
+    "steps": [
+      "Set the CSS viewport size.",
+      "Sign in.",
+      "Add a product.",
+      "Complete an order."
+    ],
+    "expected_result": "No horizontal overflow; controls stay within the viewport; order confirmed.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "responsive",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "50f834f1ff750a1db490939d2b92d681a360a869ebd1cf51dbcfca79ca8c1fcb",
+    "contract_hash": "b73a541a7579f6e0d61151ed9f7bcf3c0050adf72f865e009c65e70e8592d3ce"
+  },
+  {
+    "id": "TC-ROBUSTNESS_CART",
+    "automation_id": "robustness_cart",
+    "user_story_id": "US-06",
+    "acceptance_criterion": "AC-06-4",
+    "objective": "Repeat three add/remove cycles.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Execute and check the described journey."
+    ],
+    "expected_result": "The badge alternates between 1 and absent; the final cart is empty.",
+    "test_type": "positive",
+    "technique": "robustness",
+    "suite": "performance",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "50f834f1ff750a1db490939d2b92d681a360a869ebd1cf51dbcfca79ca8c1fcb",
+    "contract_hash": "c8cb554dc14c74b9a87edcf41ec8031dae0e5646501ebe77952230582a0f3d76"
+  },
+  {
+    "id": "TC-ROBUSTNESS_REFRESH",
+    "automation_id": "robustness_refresh",
+    "user_story_id": "US-06",
+    "acceptance_criterion": "AC-06-4",
+    "objective": "Refresh the cart three times.",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "products": [
+        "Sauce Labs Backpack"
+      ]
+    },
+    "steps": [
+      "Sign in.",
+      "Execute and check the described journey."
+    ],
+    "expected_result": "The product and badge 1 are preserved after every refresh.",
+    "test_type": "positive",
+    "technique": "robustness",
+    "suite": "performance",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "50f834f1ff750a1db490939d2b92d681a360a869ebd1cf51dbcfca79ca8c1fcb",
+    "contract_hash": "e5b7fbb4fcd0037f47c4dbdbfd0f689d90f12527e341fd951b2231c0f1277faa"
+  },
+  {
+    "id": "TC-SORT_AZ",
+    "automation_id": "sort_az",
+    "user_story_id": "US-02",
+    "acceptance_criterion": "AC-02-2",
+    "objective": "Sort products: az",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "sort": "az"
+    },
+    "steps": [
+      "Sign in.",
+      "Select the specified sorting option.",
+      "Compare the list against an independent sort."
+    ],
+    "expected_result": "All six items are correctly ordered and no product disappears.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "1f49c8edeb6267de782f0fa1dc5ccdb28b26ec5b5806094e2e8a8711764f5306",
+    "contract_hash": "fe3f889ca951c77ecb49ab3cb4161a70857491bc6eaeb4d4dec3d1381e977e7f"
+  },
+  {
+    "id": "TC-SORT_HILO",
+    "automation_id": "sort_hilo",
+    "user_story_id": "US-02",
+    "acceptance_criterion": "AC-02-2",
+    "objective": "Sort products: hilo",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "sort": "hilo"
+    },
+    "steps": [
+      "Sign in.",
+      "Select the specified sorting option.",
+      "Compare the list against an independent sort."
+    ],
+    "expected_result": "All six items are correctly ordered and no product disappears.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "1f49c8edeb6267de782f0fa1dc5ccdb28b26ec5b5806094e2e8a8711764f5306",
+    "contract_hash": "161030a599cd4eb87ccf5d1f43a55183002e7aaae4dd0644faa75bbccbec50c9"
+  },
+  {
+    "id": "TC-SORT_LOHI",
+    "automation_id": "sort_lohi",
+    "user_story_id": "US-02",
+    "acceptance_criterion": "AC-02-2",
+    "objective": "Sort products: lohi",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "sort": "lohi"
+    },
+    "steps": [
+      "Sign in.",
+      "Select the specified sorting option.",
+      "Compare the list against an independent sort."
+    ],
+    "expected_result": "All six items are correctly ordered and no product disappears.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "1f49c8edeb6267de782f0fa1dc5ccdb28b26ec5b5806094e2e8a8711764f5306",
+    "contract_hash": "00430f2bf544fad67e81d19a7a59b2901f2310f32a5743cc2c49dfe33ad5bad8"
+  },
+  {
+    "id": "TC-SORT_ZA",
+    "automation_id": "sort_za",
+    "user_story_id": "US-02",
+    "acceptance_criterion": "AC-02-2",
+    "objective": "Sort products: za",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "sort": "za"
+    },
+    "steps": [
+      "Sign in.",
+      "Select the specified sorting option.",
+      "Compare the list against an independent sort."
+    ],
+    "expected_result": "All six items are correctly ordered and no product disappears.",
+    "test_type": "positive",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "1f49c8edeb6267de782f0fa1dc5ccdb28b26ec5b5806094e2e8a8711764f5306",
+    "contract_hash": "78326403d873c2fa5888eb0adf194ee3e7c906233706854d9ab1dd5ef3d7d41e"
+  },
+  {
+    "id": "TC-UNKNOWN_USER",
+    "automation_id": "unknown_user",
+    "user_story_id": "US-01",
+    "acceptance_criterion": "AC-01-2",
+    "objective": "Verify scenario unknown_user",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "unknown_student",
+      "password": "secret_sauce"
+    },
+    "steps": [
+      "Open the login page.",
+      "Enter the specified data.",
+      "Click Login and check the result."
+    ],
+    "expected_result": "Username and password do not match",
+    "test_type": "negative",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "6756373d6a1a87d14a20ad9eb0adf236bc8f8daf92da00bc499fa3cfe83a8902",
+    "contract_hash": "255f46b300717c614d0f00c5ae36d82675e1df8f4fa2186cbcaef3f98ee6b4c8"
+  },
+  {
+    "id": "TC-WRONG_PASSWORD",
+    "automation_id": "wrong_password",
+    "user_story_id": "US-01",
+    "acceptance_criterion": "AC-01-2",
+    "objective": "Verify scenario wrong_password",
+    "preconditions": "Fresh browser session; SauceDemo is reachable; standard catalogue.",
+    "test_data": {
+      "username": "standard_user",
+      "password": "incorrect"
+    },
+    "steps": [
+      "Open the login page.",
+      "Enter the specified data.",
+      "Click Login and check the result."
+    ],
+    "expected_result": "Username and password do not match",
+    "test_type": "negative",
+    "technique": "equivalence_partitioning",
+    "suite": "functional",
+    "origin": "reference",
+    "status": "approved",
+    "reviewer": "Assistant technical review — English edition",
+    "reviewed_at": "2026-12-10T21:13:00+00:00",
+    "requirements_hash": "6756373d6a1a87d14a20ad9eb0adf236bc8f8daf92da00bc499fa3cfe83a8902",
+    "contract_hash": "a4be70fe901a7074a2124c95f579b8698f923d6a70edf1ad8f3ac929cf52f74a"
+  }
+]

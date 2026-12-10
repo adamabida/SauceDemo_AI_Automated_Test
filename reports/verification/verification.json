@@ -1,0 +1,30 @@
+{
+  "language": "English",
+  "platform_unit_tests": {
+    "passed": 15,
+    "failed": 0,
+    "log": "unit_tests.txt"
+  },
+  "selenium_collection": {
+    "collected": 45,
+    "functional": 32,
+    "cross_browser": 6,
+    "responsive": 3,
+    "performance": 4,
+    "log": "collection.txt"
+  },
+  "live_validation": {
+    "status": "not_completed",
+    "reason": "The build environment blocks local sockets and external API connections.",
+    "previous_selenium_attempt": "selenium_environment_error.log",
+    "actual_gemini_cases_generated": 0
+  },
+  "browser_inspection": [
+    "standard_user login",
+    "Backpack in cart",
+    "required first-name error",
+    "order overview",
+    "order confirmation"
+  ],
+  "note": "Mocked API responses verify response handling only; they do not represent actual Gemini generation."
+}
